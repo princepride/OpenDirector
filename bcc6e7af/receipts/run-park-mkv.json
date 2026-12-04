@@ -1,0 +1,131 @@
+{
+ "name": "park-mkv",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 43.4,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.207,
+  "audio": true
+ },
+ "sourceAsset": "9d802d35-58f3-52b8-8e41-bd3fa1dd25c9",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   1.6
+  ],
+  [
+   "正在跟踪人物",
+   2.7
+  ],
+  [
+   "正在估计相机和场景",
+   16.6
+  ],
+  [
+   "正在重建三维人体",
+   21.2
+  ],
+  [
+   "正在渲染白模",
+   30.5
+  ],
+  [
+   "正在保存结果",
+   42.3
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.167,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "08ef7304-7f02-5952-aa16-d7fdc95ee983",
+   "kind": "video",
+   "name": "own-park-two-people-dog-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-two-people-dog-blockout",
+   "canvasItemId": "ab7531c7-83b4-5f3f-a6dd-b101aecd9b90"
+  },
+  {
+   "id": "0b7adfb6-d80e-5726-8dc5-f7b85430c691",
+   "kind": "file",
+   "name": "own-park-two-people-dog-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-two-people-dog-blockout-layout",
+   "canvasItemId": "bf71b01e-8365-5df4-806d-c87c0c0c1150"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 903681,
+  "metersPerDepthUnit": 10.082762,
+  "estimatedFrames": 124,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    113
+   ],
+   [
+    1,
+    "#296bdb",
+    98
+   ]
+  ],
+  "alignment": {
+   "samples": 210,
+   "correctionPercentiles": {
+    "p10": 0.9616,
+    "p50": 1.0,
+    "p90": 1.0531
+   }
+  }
+ }
+}

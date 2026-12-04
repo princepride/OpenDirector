@@ -1,0 +1,222 @@
+{
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "name": "park",
+ "frames": 124,
+ "fps": 24.0,
+ "size": [
+  480,
+  832
+ ],
+ "silhouetteIoU": {
+  "union": {
+   "n": 113,
+   "mean": 0.85,
+   "median": 0.851,
+   "p10": 0.83,
+   "min": 0.015
+  },
+  "perPerson": {
+   "0": {
+    "n": 113,
+    "mean": 0.887,
+    "median": 0.898,
+    "p10": 0.873,
+    "min": 0.015
+   },
+   "1": {
+    "n": 98,
+    "mean": 0.797,
+    "median": 0.827,
+    "p10": 0.713,
+    "min": 0.06
+   }
+  }
+ },
+ "keypointsInsideSourceMask": {
+  "n": 209,
+  "mean": 0.985,
+  "median": 1.0,
+  "p10": 1.0,
+  "min": 0.0
+ },
+ "boxTrack": {
+  "framesWithPersonInBoth": 112,
+  "framesWithPersonSource": 113,
+  "framesWithPersonBlockout": 112,
+  "iou": {
+   "n": 112,
+   "mean": 0.746,
+   "median": 0.758,
+   "p10": 0.392,
+   "min": 0.334
+  }
+ },
+ "eventTiming": {
+  "firstSeen": {
+   "source": 0,
+   "blockout": 0,
+   "frames": 0
+  },
+  "lastSeen": {
+   "source": 112,
+   "blockout": 111,
+   "frames": -1
+  },
+  "seriesLag": {
+   "centerX": {
+    "bestShiftFrames": -1,
+    "correlationAtBest": 0.872,
+    "correlationAtZero": 0.867
+   },
+   "centerY": {
+    "bestShiftFrames": -12,
+    "correlationAtBest": -0.025,
+    "correlationAtZero": -0.307
+   },
+   "width": {
+    "bestShiftFrames": -1,
+    "correlationAtBest": 0.861,
+    "correlationAtZero": 0.844
+   },
+   "height": {
+    "bestShiftFrames": -12,
+    "correlationAtBest": 0.574,
+    "correlationAtZero": 0.385
+   }
+  }
+ },
+ "cameraPath": {
+  "unit": "meter",
+  "pathLength": 0.342,
+  "maxDistanceFromStart": 0.036,
+  "maxRotationFromStartDegrees": 0.36,
+  "maxStepPerFrame": 0.0155,
+  "maxRotationPerFrameDegrees": 0.191,
+  "medianRotationPerFrameDegrees": 0.0
+ },
+ "scale": {
+  "metersPerDepthUnit": 10.082764,
+  "samples": 210,
+  "correctionPercentiles": {
+   "p10": 0.9616,
+   "p50": 1.0,
+   "p90": 1.0531
+  }
+ },
+ "perFrameUnionIoU": [
+  0.839,
+  0.836,
+  0.84,
+  0.835,
+  0.839,
+  0.84,
+  0.841,
+  0.85,
+  0.842,
+  0.837,
+  0.835,
+  0.827,
+  0.83,
+  0.833,
+  0.841,
+  0.834,
+  0.841,
+  0.843,
+  0.836,
+  0.83,
+  0.834,
+  0.85,
+  0.854,
+  0.854,
+  0.85,
+  0.858,
+  0.858,
+  0.86,
+  0.852,
+  0.858,
+  0.855,
+  0.847,
+  0.854,
+  0.846,
+  0.844,
+  0.831,
+  0.824,
+  0.829,
+  0.837,
+  0.837,
+  0.85,
+  0.846,
+  0.855,
+  0.856,
+  0.855,
+  0.859,
+  0.863,
+  0.864,
+  0.864,
+  0.864,
+  0.859,
+  0.864,
+  0.865,
+  0.866,
+  0.871,
+  0.864,
+  0.858,
+  0.85,
+  0.847,
+  0.844,
+  0.832,
+  0.836,
+  0.831,
+  0.841,
+  0.838,
+  0.843,
+  0.844,
+  0.846,
+  0.851,
+  0.862,
+  0.868,
+  0.866,
+  0.873,
+  0.875,
+  0.877,
+  0.876,
+  0.885,
+  0.884,
+  0.884,
+  0.885,
+  0.905,
+  0.893,
+  0.885,
+  0.874,
+  0.859,
+  0.843,
+  0.828,
+  0.827,
+  0.826,
+  0.84,
+  0.843,
+  0.848,
+  0.88,
+  0.884,
+  0.893,
+  0.885,
+  0.923,
+  0.922,
+  0.918,
+  0.915,
+  0.917,
+  0.912,
+  0.901,
+  0.896,
+  0.899,
+  0.911,
+  0.901,
+  0.894,
+  0.839,
+  0.811,
+  0.773,
+  0.803,
+  0.015
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "name": "park",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 43.8,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.175,
+  "audio": true
+ },
+ "sourceAsset": "00aac0cb-9e24-5772-9b27-6f135b08847d",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   1.6
+  ],
+  [
+   "正在跟踪人物",
+   2.6
+  ],
+  [
+   "正在估计相机和场景",
+   17.0
+  ],
+  [
+   "正在重建三维人体",
+   22.2
+  ],
+  [
+   "正在渲染白模",
+   31.5
+  ],
+  [
+   "正在保存结果",
+   42.8
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.167,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "a1e343f4-caec-5ec9-9c2c-e2926b112c4f",
+   "kind": "video",
+   "name": "own-park-two-people-dog-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-two-people-dog-blockout",
+   "canvasItemId": "ab2301a6-977b-56fe-b45f-1484ff35250e"
+  },
+  {
+   "id": "5952b207-3a4c-534d-a849-c39532da6f41",
+   "kind": "file",
+   "name": "own-park-two-people-dog-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-two-people-dog-blockout-layout",
+   "canvasItemId": "c3f3fe18-3a64-561f-9efb-0b549f62b3a7"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 903682,
+  "metersPerDepthUnit": 10.082764,
+  "estimatedFrames": 124,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    113
+   ],
+   [
+    1,
+    "#296bdb",
+    98
+   ]
+  ],
+  "alignment": {
+   "samples": 210,
+   "correctionPercentiles": {
+    "p10": 0.9616,
+    "p50": 1.0,
+    "p90": 1.0531
+   }
+  }
+ }
+}

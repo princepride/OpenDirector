@@ -1,0 +1,877 @@
+# live path: the agent turn bridge socket and the CLI launcher an agent's shell gets
+
+# {"OPENDIRECTOR_AGENT_SOCKET": "/tmp/od-blockout-bridge-2549938/cli.sock", "OPENDIRECTOR_PROJECT_ID": "8f9979c8-a480-439f-b86f-53d1236c09aa"}
+
+$ opendirector video blockout --help | head -20
+                                                                                
+ Usage: opendirector video blockout [OPTIONS]                                   
+                                                                                
+ Rebuild one video as a 3D blockout in the background; keeps the original.      
+ Query the returned task ID.                                                    
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ *  --asset-id            <uuid>  [required]                                  │
+│ *  --operation-id        <uuid>  [required]                                  │
+│    --help                        Show this message and exit.                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+[exit 0, 3.0 s]
+
+$ opendirector video blockout --asset-id cc5d6426-1839-55cf-b1f4-d310568d980a --operation-id 474f92f5-7ccb-472b-ba48-331dbcfa91a7
+{
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "queued",
+  "phase": "排队中",
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": null,
+  "revision": 1,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "active",
+  "cancelRequested": false,
+  "modelCalls": [],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.7 s]
+
+$ opendirector video blockout-task 474f92f5-7ccb-472b-ba48-331dbcfa91a7
+{
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [
+    {
+      "id": "b3a1ca28-4400-58c9-b0f5-ddbaa18dd5a6",
+      "kind": "video",
+      "name": "sample-a-source-blockout.mp4",
+      "type": "video/mp4",
+      "width": 1136,
+      "height": 476,
+      "durationMs": 5167,
+      "title": "sample-a-source-blockout",
+      "canvasItemId": "c2ed2c2d-2e3b-5828-9936-ff278a73d51d"
+    },
+    {
+      "id": "31238e24-8955-5bc3-bb76-55531d740f60",
+      "kind": "file",
+      "name": "sample-a-source-blockout-layout.json",
+      "type": "application/octet-stream",
+      "width": null,
+      "height": null,
+      "durationMs": null,
+      "title": "sample-a-source-blockout-layout",
+      "canvasItemId": "7e6a17a3-3129-51fd-8f68-4dea0b62e4e1"
+    }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": "2026-12-04T12:26:56.614199+00:00",
+  "revision": 19,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+    {
+      "id": "61866c2f-768a-5358-8d9f-25e128154342",
+      "capability": "video.matting",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "4c046d4e-2f10-52fe-b3b7-f46e8a0c9441",
+      "capability": "video.camera",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "10bce2a1-78a6-5f94-b0e6-53fa1c62e6d5",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "f3d3c8d3-63da-5e48-bfdf-309fdc47bf92",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.4 s]
+
+$ opendirector video blockout-task 474f92f5-7ccb-472b-ba48-331dbcfa91a7 --action publish
+{
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [
+    {
+      "id": "b3a1ca28-4400-58c9-b0f5-ddbaa18dd5a6",
+      "kind": "video",
+      "name": "sample-a-source-blockout.mp4",
+      "type": "video/mp4",
+      "width": 1136,
+      "height": 476,
+      "durationMs": 5167,
+      "title": "sample-a-source-blockout",
+      "canvasItemId": "c2ed2c2d-2e3b-5828-9936-ff278a73d51d"
+    },
+    {
+      "id": "31238e24-8955-5bc3-bb76-55531d740f60",
+      "kind": "file",
+      "name": "sample-a-source-blockout-layout.json",
+      "type": "application/octet-stream",
+      "width": null,
+      "height": null,
+      "durationMs": null,
+      "title": "sample-a-source-blockout-layout",
+      "canvasItemId": "7e6a17a3-3129-51fd-8f68-4dea0b62e4e1"
+    }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": "2026-12-04T12:26:56.614199+00:00",
+  "revision": 20,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+    {
+      "id": "61866c2f-768a-5358-8d9f-25e128154342",
+      "capability": "video.matting",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "4c046d4e-2f10-52fe-b3b7-f46e8a0c9441",
+      "capability": "video.camera",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "10bce2a1-78a6-5f94-b0e6-53fa1c62e6d5",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "f3d3c8d3-63da-5e48-bfdf-309fdc47bf92",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "placed",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.6 s]
+
+# offline path: the agent's editing session is closed; no bridge; the CLI opens its own session and talks to the tool-task HTTP endpoints
+
+$ opendirector --url http://127.0.0.1:8461 --project 8f9979c8-a480-439f-b86f-53d1236c09aa video blockout --asset-id cc5d6426-1839-55cf-b1f4-d310568d980a --operation-id d4abe09a-61dd-4f30-ae5c-6d00e01cef9b
+{
+  "schemaVersion": 1,
+  "id": "d4abe09a-61dd-4f30-ae5c-6d00e01cef9b",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "queued",
+  "phase": "排队中",
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [],
+  "error": null,
+  "createdAt": "2026-12-04T12:27:05.850827+00:00",
+  "finishedAt": null,
+  "revision": 1,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "active",
+  "cancelRequested": false,
+  "modelCalls": [],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.8 s]
+
+$ opendirector --url http://127.0.0.1:8461 --project 8f9979c8-a480-439f-b86f-53d1236c09aa video blockout-task d4abe09a-61dd-4f30-ae5c-6d00e01cef9b
+{
+  "schemaVersion": 1,
+  "id": "d4abe09a-61dd-4f30-ae5c-6d00e01cef9b",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [
+    {
+      "id": "dbfcc9d9-0230-58bf-9f62-b023cb139cb8",
+      "kind": "video",
+      "name": "sample-a-source-blockout.mp4",
+      "type": "video/mp4",
+      "width": 1136,
+      "height": 476,
+      "durationMs": 5167,
+      "title": "sample-a-source-blockout",
+      "canvasItemId": "301d8e5d-3a2b-58c3-9e6a-da24e4586a91"
+    },
+    {
+      "id": "eb75ed53-cd4c-5328-9c64-b24f57e3a5d5",
+      "kind": "file",
+      "name": "sample-a-source-blockout-layout.json",
+      "type": "application/octet-stream",
+      "width": null,
+      "height": null,
+      "durationMs": null,
+      "title": "sample-a-source-blockout-layout",
+      "canvasItemId": "4481a341-ae74-505d-8dcf-4b48ae5cf2db"
+    }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:27:05.850827+00:00",
+  "finishedAt": "2026-12-04T12:27:45.173149+00:00",
+  "revision": 19,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+    {
+      "id": "cd81c5e3-f016-5207-88fc-3d59b17be942",
+      "capability": "video.matting",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "fae12746-9ac3-503f-a8a1-268bc4886da9",
+      "capability": "video.camera",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "7d65a33c-aa5b-54e4-9c19-421e4e30932c",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "5e169d43-edc3-54dc-aeeb-d0e1bfec5cf1",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.5 s]
+
+$ opendirector --url http://127.0.0.1:8461 --project 8f9979c8-a480-439f-b86f-53d1236c09aa video blockout-task d4abe09a-61dd-4f30-ae5c-6d00e01cef9b --action publish
+{
+  "schemaVersion": 1,
+  "id": "d4abe09a-61dd-4f30-ae5c-6d00e01cef9b",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+    "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+    "video.matting": {
+      "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+      "kind": "video",
+      "url": "http://127.0.0.1:8451/v1",
+      "modelId": "jetjodh/sam3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_segmentation",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.camera": {
+      "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+      "kind": "video",
+      "url": "http://127.0.0.1:8452/v1",
+      "modelId": "depth-anything/DA3-LARGE-1.1",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_depth",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    },
+    "video.body_capture": {
+      "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+      "kind": "video",
+      "url": "http://127.0.0.1:8453/v1",
+      "modelId": "jetjodh/sam-3d-body-dinov3",
+      "connectionType": "self_hosted",
+      "protocol": "vllm_omni_bodies",
+      "authMode": "none",
+      "proxyMode": "direct",
+      "inputModalities": null,
+      "videoAdapter": "auto",
+      "videoCapabilities": null
+    }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+    "video.matting",
+    "video.camera",
+    "video.body_capture"
+  ],
+  "outputs": [
+    {
+      "id": "dbfcc9d9-0230-58bf-9f62-b023cb139cb8",
+      "kind": "video",
+      "name": "sample-a-source-blockout.mp4",
+      "type": "video/mp4",
+      "width": 1136,
+      "height": 476,
+      "durationMs": 5167,
+      "title": "sample-a-source-blockout",
+      "canvasItemId": "301d8e5d-3a2b-58c3-9e6a-da24e4586a91"
+    },
+    {
+      "id": "eb75ed53-cd4c-5328-9c64-b24f57e3a5d5",
+      "kind": "file",
+      "name": "sample-a-source-blockout-layout.json",
+      "type": "application/octet-stream",
+      "width": null,
+      "height": null,
+      "durationMs": null,
+      "title": "sample-a-source-blockout-layout",
+      "canvasItemId": "4481a341-ae74-505d-8dcf-4b48ae5cf2db"
+    }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:27:05.850827+00:00",
+  "finishedAt": "2026-12-04T12:27:45.173149+00:00",
+  "revision": 20,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+    {
+      "id": "cd81c5e3-f016-5207-88fc-3d59b17be942",
+      "capability": "video.matting",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "fae12746-9ac3-503f-a8a1-268bc4886da9",
+      "capability": "video.camera",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "7d65a33c-aa5b-54e4-9c19-421e4e30932c",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    },
+    {
+      "id": "5e169d43-edc3-54dc-aeeb-d0e1bfec5cf1",
+      "capability": "video.body_capture",
+      "kind": "request",
+      "state": "succeeded",
+      "externalTaskId": null,
+      "cancellation": "not_requested"
+    }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "placed",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.8 s]
+
+$ opendirector --url http://127.0.0.1:8461 --project 8f9979c8-a480-439f-b86f-53d1236c09aa video compress --asset-id cc5d6426-1839-55cf-b1f4-d310568d980a --operation-id d14a5cee-a8e0-4778-92a6-d460237299bf --preset preview
+{
+  "schemaVersion": 1,
+  "id": "d14a5cee-a8e0-4778-92a6-d460237299bf",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-compress",
+  "status": "queued",
+  "phase": "排队中",
+  "sourceAssetIds": [
+    "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {
+    "preset": "preview"
+  },
+  "modelConfigIds": {},
+  "modelSnapshots": {},
+  "requestedModelConfigIds": {},
+  "requires": [],
+  "outputs": [],
+  "error": null,
+  "createdAt": "2026-12-04T12:27:54.168119+00:00",
+  "finishedAt": null,
+  "revision": 1,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "active",
+  "cancelRequested": false,
+  "modelCalls": [],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+    {
+      "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+      "revision": 1,
+      "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+      "kind": "video"
+    }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+}
+[exit 0, 2.7 s]
+
+$ opendirector --url http://127.0.0.1:8461 --project 8f9979c8-a480-439f-b86f-53d1236c09aa video blockout-task d14a5cee-a8e0-4778-92a6-d460237299bf
+{
+  "error": "Select a video blockout task.",
+  "code": "invalid_input"
+}
+[exit 1, 2.3 s]

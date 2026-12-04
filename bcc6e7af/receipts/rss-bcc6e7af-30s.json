@@ -1,0 +1,10 @@
+{
+ "label": "after-after-30s-run",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "pid": 2506133,
+ "cmdline": "~/od-worktrees/video-blockout-3d/.venv/bin/python -m opendirector_api.server --port 8461 --log-level info",
+ "VmHWM": "1139360 kB",
+ "VmRSS": "623508 kB"
+}

@@ -1,0 +1,666 @@
+{
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "path": "opendirector CLI -> turn bridge socket -> ToolGateway.call -> the server's AgentTools",
+ "project": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+ "sourceAsset": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+ "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+ "wallSeconds": 45.3,
+ "submitted": {
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "queued",
+  "phase": "排队中",
+  "sourceAssetIds": [
+   "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+   "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+   "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+   "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+   "video.matting": {
+    "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "kind": "video",
+    "url": "http://127.0.0.1:8451/v1",
+    "modelId": "jetjodh/sam3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_segmentation",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.camera": {
+    "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "kind": "video",
+    "url": "http://127.0.0.1:8452/v1",
+    "modelId": "depth-anything/DA3-LARGE-1.1",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_depth",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.body_capture": {
+    "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+    "kind": "video",
+    "url": "http://127.0.0.1:8453/v1",
+    "modelId": "jetjodh/sam-3d-body-dinov3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_bodies",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+   "video.matting",
+   "video.camera",
+   "video.body_capture"
+  ],
+  "outputs": [],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": null,
+  "revision": 1,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "active",
+  "cancelRequested": false,
+  "modelCalls": [],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+   {
+    "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+    "revision": 1,
+    "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+    "kind": "video"
+   }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+ },
+ "final": {
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+   "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+   "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+   "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+   "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+   "video.matting": {
+    "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "kind": "video",
+    "url": "http://127.0.0.1:8451/v1",
+    "modelId": "jetjodh/sam3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_segmentation",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.camera": {
+    "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "kind": "video",
+    "url": "http://127.0.0.1:8452/v1",
+    "modelId": "depth-anything/DA3-LARGE-1.1",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_depth",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.body_capture": {
+    "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+    "kind": "video",
+    "url": "http://127.0.0.1:8453/v1",
+    "modelId": "jetjodh/sam-3d-body-dinov3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_bodies",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+   "video.matting",
+   "video.camera",
+   "video.body_capture"
+  ],
+  "outputs": [
+   {
+    "id": "b3a1ca28-4400-58c9-b0f5-ddbaa18dd5a6",
+    "kind": "video",
+    "name": "sample-a-source-blockout.mp4",
+    "type": "video/mp4",
+    "width": 1136,
+    "height": 476,
+    "durationMs": 5167,
+    "title": "sample-a-source-blockout",
+    "canvasItemId": "c2ed2c2d-2e3b-5828-9936-ff278a73d51d"
+   },
+   {
+    "id": "31238e24-8955-5bc3-bb76-55531d740f60",
+    "kind": "file",
+    "name": "sample-a-source-blockout-layout.json",
+    "type": "application/octet-stream",
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "title": "sample-a-source-blockout-layout",
+    "canvasItemId": "7e6a17a3-3129-51fd-8f68-4dea0b62e4e1"
+   }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": "2026-12-04T12:26:56.614199+00:00",
+  "revision": 19,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+   {
+    "id": "61866c2f-768a-5358-8d9f-25e128154342",
+    "capability": "video.matting",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "4c046d4e-2f10-52fe-b3b7-f46e8a0c9441",
+    "capability": "video.camera",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "10bce2a1-78a6-5f94-b0e6-53fa1c62e6d5",
+    "capability": "video.body_capture",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "f3d3c8d3-63da-5e48-bfdf-309fdc47bf92",
+    "capability": "video.body_capture",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "pending",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+   {
+    "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+    "revision": 1,
+    "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+    "kind": "video"
+   }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+ },
+ "published": {
+  "schemaVersion": 1,
+  "id": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+  "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+  "tool": "video-blockout",
+  "status": "succeeded",
+  "phase": null,
+  "sourceAssetIds": [
+   "cc5d6426-1839-55cf-b1f4-d310568d980a"
+  ],
+  "maskAssetId": null,
+  "annotationAssetId": null,
+  "boxes": [],
+  "parameters": {},
+  "modelConfigIds": {
+   "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+   "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+   "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+  },
+  "modelSnapshots": {
+   "video.matting": {
+    "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+    "kind": "video",
+    "url": "http://127.0.0.1:8451/v1",
+    "modelId": "jetjodh/sam3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_segmentation",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.camera": {
+    "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+    "kind": "video",
+    "url": "http://127.0.0.1:8452/v1",
+    "modelId": "depth-anything/DA3-LARGE-1.1",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_depth",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   },
+   "video.body_capture": {
+    "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+    "kind": "video",
+    "url": "http://127.0.0.1:8453/v1",
+    "modelId": "jetjodh/sam-3d-body-dinov3",
+    "connectionType": "self_hosted",
+    "protocol": "vllm_omni_bodies",
+    "authMode": "none",
+    "proxyMode": "direct",
+    "inputModalities": null,
+    "videoAdapter": "auto",
+    "videoCapabilities": null
+   }
+  },
+  "requestedModelConfigIds": {},
+  "requires": [
+   "video.matting",
+   "video.camera",
+   "video.body_capture"
+  ],
+  "outputs": [
+   {
+    "id": "b3a1ca28-4400-58c9-b0f5-ddbaa18dd5a6",
+    "kind": "video",
+    "name": "sample-a-source-blockout.mp4",
+    "type": "video/mp4",
+    "width": 1136,
+    "height": 476,
+    "durationMs": 5167,
+    "title": "sample-a-source-blockout",
+    "canvasItemId": "c2ed2c2d-2e3b-5828-9936-ff278a73d51d"
+   },
+   {
+    "id": "31238e24-8955-5bc3-bb76-55531d740f60",
+    "kind": "file",
+    "name": "sample-a-source-blockout-layout.json",
+    "type": "application/octet-stream",
+    "width": null,
+    "height": null,
+    "durationMs": null,
+    "title": "sample-a-source-blockout-layout",
+    "canvasItemId": "7e6a17a3-3129-51fd-8f68-4dea0b62e4e1"
+   }
+  ],
+  "error": null,
+  "createdAt": "2026-12-04T12:26:17.707058+00:00",
+  "finishedAt": "2026-12-04T12:26:56.614199+00:00",
+  "revision": 20,
+  "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+  "localState": "stopped",
+  "cancelRequested": false,
+  "modelCalls": [
+   {
+    "id": "61866c2f-768a-5358-8d9f-25e128154342",
+    "capability": "video.matting",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "4c046d4e-2f10-52fe-b3b7-f46e8a0c9441",
+    "capability": "video.camera",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "10bce2a1-78a6-5f94-b0e6-53fa1c62e6d5",
+    "capability": "video.body_capture",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   },
+   {
+    "id": "f3d3c8d3-63da-5e48-bfdf-309fdc47bf92",
+    "capability": "video.body_capture",
+    "kind": "request",
+    "state": "succeeded",
+    "externalTaskId": null,
+    "cancellation": "not_requested"
+   }
+  ],
+  "canvas": null,
+  "sourceFingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+  "sourceKind": "video",
+  "placement": "placed",
+  "draftSnapshot": null,
+  "draftBinding": null,
+  "sourceAssets": [
+   {
+    "assetId": "cc5d6426-1839-55cf-b1f4-d310568d980a",
+    "revision": 1,
+    "fingerprint": "sha256:ec72575d1a1f0501c07cb66bf816f99cb48e31427135faddacbae3470427c92a",
+    "kind": "video"
+   }
+  ],
+  "auxiliaryAssets": {},
+  "targetSnapshot": null,
+  "targetIntent": null
+ },
+ "bridgeEvents": [
+  {
+   "type": "tool",
+   "id": "cli:474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+   "name": "opendirector video blockout",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "sourceAssetId": "cc5d6426-1839-55cf-b1f4-d310568d980a"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+   "name": "opendirector video blockout",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "sourceAssetId": "cc5d6426-1839-55cf-b1f4-d310568d980a"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:3b8a3f93-6b72-48b6-90dc-f751bdbc6cf9",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:3b8a3f93-6b72-48b6-90dc-f751bdbc6cf9",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:a8f2b7f3-046f-4d85-a109-0dbfb28e767a",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:a8f2b7f3-046f-4d85-a109-0dbfb28e767a",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:e1cbd389-0a97-4140-83b1-e888cf7aa5ae",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:e1cbd389-0a97-4140-83b1-e888cf7aa5ae",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:e0df8a61-7632-4919-a0b2-58728533f0c4",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:e0df8a61-7632-4919-a0b2-58728533f0c4",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:665e1355-d977-43fe-809d-d8b407a16a3e",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:665e1355-d977-43fe-809d-d8b407a16a3e",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:83bd53c5-444d-416a-ae2a-eeeec8fb5263",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:83bd53c5-444d-416a-ae2a-eeeec8fb5263",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:ab016970-3ae7-4806-89e7-f9c88f5088be",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:ab016970-3ae7-4806-89e7-f9c88f5088be",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:9aeb26b6-689f-406e-8ef4-88620d2488eb",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:9aeb26b6-689f-406e-8ef4-88620d2488eb",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:850d3ccf-8e53-442f-a704-a5e515266913",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:850d3ccf-8e53-442f-a704-a5e515266913",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:97fff960-749e-4978-9afe-369976b1395b",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:97fff960-749e-4978-9afe-369976b1395b",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "get"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:22a1a0c0-9703-4708-9084-9af2bc847a2a",
+   "name": "opendirector video blockout-task",
+   "status": "running",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "publish"
+   }
+  },
+  {
+   "type": "tool",
+   "id": "cli:22a1a0c0-9703-4708-9084-9af2bc847a2a",
+   "name": "opendirector video blockout-task",
+   "status": "complete",
+   "error": null,
+   "arguments": {
+    "taskId": "474f92f5-7ccb-472b-ba48-331dbcfa91a7",
+    "action": "publish"
+   }
+  }
+ ]
+}

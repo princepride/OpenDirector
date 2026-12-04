@@ -1,0 +1,187 @@
+{
+ "schemaVersion": 1,
+ "id": "08abba34-4c2f-47d3-b0db-486db5c0965a",
+ "projectId": "7662a218-38b6-4688-b42f-d88302c46e1e",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "phase": null,
+ "sourceAssetIds": [
+  "758a2acf-8671-5fc8-aee4-396fe9e3e2f8"
+ ],
+ "maskAssetId": null,
+ "annotationAssetId": null,
+ "boxes": [],
+ "parameters": {},
+ "modelConfigIds": {
+  "video.matting": "a49b38ad-e191-423f-acdb-696f715ad3be",
+  "video.camera": "c1d6fcef-87b8-472e-ac69-b5b38d3e8e74",
+  "video.body_capture": "a6b0e112-a5a6-4872-8135-446ca00d72a1"
+ },
+ "modelSnapshots": {
+  "video.matting": {
+   "id": "a49b38ad-e191-423f-acdb-696f715ad3be",
+   "kind": "video",
+   "url": "http://127.0.0.1:8451/v1",
+   "modelId": "jetjodh/sam3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_segmentation",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.camera": {
+   "id": "c1d6fcef-87b8-472e-ac69-b5b38d3e8e74",
+   "kind": "video",
+   "url": "http://127.0.0.1:8452/v1",
+   "modelId": "depth-anything/DA3-LARGE-1.1",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_depth",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.body_capture": {
+   "id": "a6b0e112-a5a6-4872-8135-446ca00d72a1",
+   "kind": "video",
+   "url": "http://127.0.0.1:8453/v1",
+   "modelId": "jetjodh/sam-3d-body-dinov3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_bodies",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  }
+ },
+ "requestedModelConfigIds": {},
+ "requires": [
+  "video.matting",
+  "video.camera",
+  "video.body_capture"
+ ],
+ "outputs": [
+  {
+   "id": "108b5917-6b1e-5907-9d75-89a2814a63b6",
+   "kind": "video",
+   "name": "own-park-one-late-frame-blockout.mp4",
+   "type": "video/mp4",
+   "width": 480,
+   "height": 832,
+   "durationMs": 5125,
+   "title": "own-park-one-late-frame-blockout",
+   "canvasItemId": "206d60df-0d9b-554d-87a9-69f2dad3569c"
+  },
+  {
+   "id": "b102feca-ee05-5f30-9cd4-7400a3c7e75f",
+   "kind": "file",
+   "name": "own-park-one-late-frame-blockout-layout.json",
+   "type": "application/octet-stream",
+   "width": null,
+   "height": null,
+   "durationMs": null,
+   "title": "own-park-one-late-frame-blockout-layout",
+   "canvasItemId": "e2bb651a-1d23-5c11-8326-962c206380b0"
+  }
+ ],
+ "error": null,
+ "createdAt": "2026-12-04T12:11:47.559378+00:00",
+ "finishedAt": "2026-12-04T12:12:29.723925+00:00",
+ "revision": 20,
+ "workerId": "74ebd89a-ffc2-425b-a123-4f3c25bcbddd",
+ "localState": "stopped",
+ "cancelRequested": false,
+ "modelCalls": [
+  {
+   "id": "24e254e6-bed7-53cb-86ca-18a3f4a983a8",
+   "capability": "video.matting",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "0db75d66-632e-5da8-b4e9-8902341ae817",
+   "capability": "video.camera",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "ecea8425-1660-5ed1-a7ef-b4348f328b93",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "67c6aed3-3983-5858-abc0-6af1d60a4724",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  }
+ ],
+ "canvas": null,
+ "sourceFingerprint": "sha256:9a92407fe98513e656f38992221894206109b78425c9d615c679737222dcfcdc",
+ "sourceKind": "video",
+ "placement": "placed",
+ "draftSnapshot": null,
+ "draftBinding": null,
+ "sourceAssets": [
+  {
+   "assetId": "758a2acf-8671-5fc8-aee4-396fe9e3e2f8",
+   "revision": 1,
+   "fingerprint": "sha256:9a92407fe98513e656f38992221894206109b78425c9d615c679737222dcfcdc",
+   "kind": "video"
+  }
+ ],
+ "auxiliaryAssets": {},
+ "targetSnapshot": null,
+ "targetIntent": null,
+ "placementResponse": 200,
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "observedPhases": [
+  [
+   "排队中",
+   0.7
+  ],
+  [
+   "准备素材",
+   1.2
+  ],
+  [
+   "正在整理视频",
+   2.8
+  ],
+  [
+   "正在跟踪人物",
+   4.3
+  ],
+  [
+   "正在估计相机和场景",
+   16.6
+  ],
+  [
+   "正在重建三维人体",
+   21.8
+  ],
+  [
+   "正在渲染白模",
+   31.1
+  ],
+  [
+   "正在保存结果",
+   42.4
+  ]
+ ],
+ "wallSeconds": 43.0
+}

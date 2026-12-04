@@ -1,0 +1,32 @@
+{
+ "name": "refused-31s",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "failed",
+ "wallSeconds": 1.2,
+ "error": "视频脱模需要不超过 30 秒的素材，请先裁剪视频。",
+ "errorDetails": {
+  "code": "tool_blockout_duration",
+  "params": {}
+ },
+ "source": {
+  "width": 720,
+  "height": 1248,
+  "fps": "24/1",
+  "frames": 744,
+  "duration": 31.0,
+  "audio": false
+ },
+ "sourceAsset": "24cb1e08-fdb4-58f4-9c0e-016b7be28a1d",
+ "phases": [
+  [
+   "排队中",
+   0.7
+  ]
+ ],
+ "modelCalls": [],
+ "placement": "unplaced"
+}

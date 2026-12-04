@@ -1,0 +1,151 @@
+{
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "schemaVersion": 1,
+ "id": "c0d33b52-a5a3-4ce8-a8aa-b808c34b2107",
+ "projectId": "8f9979c8-a480-439f-b86f-53d1236c09aa",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "phase": null,
+ "sourceAssetIds": [
+  "76ab3989-4048-51b5-83df-4162cf6ead86"
+ ],
+ "maskAssetId": null,
+ "annotationAssetId": null,
+ "boxes": [],
+ "parameters": {},
+ "modelConfigIds": {
+  "video.matting": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+  "video.camera": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+  "video.body_capture": "6a32e49e-b749-44d9-885b-3df8a5fcee97"
+ },
+ "modelSnapshots": {
+  "video.matting": {
+   "id": "bc443450-4a25-41e6-bd85-f5cdee6e7b10",
+   "kind": "video",
+   "url": "http://127.0.0.1:8451/v1",
+   "modelId": "jetjodh/sam3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_segmentation",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.camera": {
+   "id": "0c5707fb-76d5-453b-afb4-f8dc59f30b22",
+   "kind": "video",
+   "url": "http://127.0.0.1:8452/v1",
+   "modelId": "depth-anything/DA3-LARGE-1.1",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_depth",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.body_capture": {
+   "id": "6a32e49e-b749-44d9-885b-3df8a5fcee97",
+   "kind": "video",
+   "url": "http://127.0.0.1:8453/v1",
+   "modelId": "jetjodh/sam-3d-body-dinov3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_bodies",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  }
+ },
+ "requestedModelConfigIds": {},
+ "requires": [
+  "video.matting",
+  "video.camera",
+  "video.body_capture"
+ ],
+ "outputs": [
+  {
+   "id": "5b600d8b-5c79-53eb-b3c1-671eb641a845",
+   "kind": "video",
+   "name": "own-park-two-people-dog-blockout.mp4",
+   "type": "video/mp4",
+   "width": 480,
+   "height": 832,
+   "durationMs": 5167,
+   "title": "own-park-two-people-dog-blockout",
+   "canvasItemId": "acea2c04-436b-5be4-a0f4-8a9573388109"
+  },
+  {
+   "id": "115edcf0-3302-508c-9b23-66d46cd9d743",
+   "kind": "file",
+   "name": "own-park-two-people-dog-blockout-layout.json",
+   "type": "application/octet-stream",
+   "width": null,
+   "height": null,
+   "durationMs": null,
+   "title": "own-park-two-people-dog-blockout-layout",
+   "canvasItemId": "3ddaa75b-5f12-5d86-b3a8-862e044501bb"
+  }
+ ],
+ "error": null,
+ "createdAt": "2026-12-04T12:25:28.987085+00:00",
+ "finishedAt": "2026-12-04T12:26:11.126435+00:00",
+ "revision": 20,
+ "workerId": "c645710a-3e46-4a62-86f9-4ca0474bebbc",
+ "localState": "stopped",
+ "cancelRequested": false,
+ "modelCalls": [
+  {
+   "id": "ebf0a44a-55ee-5a04-b61f-95d37100a418",
+   "capability": "video.matting",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "c029bd56-e9f3-51ef-ac4f-3c154571213b",
+   "capability": "video.camera",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "67a98d4f-fea0-599b-aba6-cbdcfadf80b8",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "b52e44c3-47c1-5c62-bbb7-fadf904b2c02",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  }
+ ],
+ "canvas": null,
+ "sourceFingerprint": "sha256:d8cca987c9822cc83878e17714216f1b4a50365ffd825d95e36a277dd5e5ed81",
+ "sourceKind": "video",
+ "placement": "placed",
+ "draftSnapshot": null,
+ "draftBinding": null,
+ "sourceAssets": [
+  {
+   "assetId": "76ab3989-4048-51b5-83df-4162cf6ead86",
+   "revision": 1,
+   "fingerprint": "sha256:d8cca987c9822cc83878e17714216f1b4a50365ffd825d95e36a277dd5e5ed81",
+   "kind": "video"
+  }
+ ],
+ "auxiliaryAssets": {},
+ "targetSnapshot": null,
+ "targetIntent": null
+}

@@ -1,0 +1,40 @@
+{
+ "name": "refused-2049-frames",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "failed",
+ "wallSeconds": 6.2,
+ "error": "视频脱模单次最多处理 2048 帧，请先裁剪视频或降低帧率。",
+ "errorDetails": {
+  "code": "tool_blockout_frames",
+  "params": {}
+ },
+ "source": {
+  "width": 854,
+  "height": 480,
+  "fps": "72/1",
+  "frames": 2001,
+  "duration": 27.792,
+  "audio": false
+ },
+ "sourceAsset": "bbd0a984-c8db-595d-9c8b-65bf7104fb17",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   2.6
+  ]
+ ],
+ "modelCalls": [],
+ "placement": "unplaced"
+}

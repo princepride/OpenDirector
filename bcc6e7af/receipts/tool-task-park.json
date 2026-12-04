@@ -1,0 +1,187 @@
+{
+ "schemaVersion": 1,
+ "id": "cf416433-4416-4bad-b0d0-3d5420a34ed4",
+ "projectId": "7662a218-38b6-4688-b42f-d88302c46e1e",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "phase": null,
+ "sourceAssetIds": [
+  "00aac0cb-9e24-5772-9b27-6f135b08847d"
+ ],
+ "maskAssetId": null,
+ "annotationAssetId": null,
+ "boxes": [],
+ "parameters": {},
+ "modelConfigIds": {
+  "video.matting": "a49b38ad-e191-423f-acdb-696f715ad3be",
+  "video.camera": "c1d6fcef-87b8-472e-ac69-b5b38d3e8e74",
+  "video.body_capture": "a6b0e112-a5a6-4872-8135-446ca00d72a1"
+ },
+ "modelSnapshots": {
+  "video.matting": {
+   "id": "a49b38ad-e191-423f-acdb-696f715ad3be",
+   "kind": "video",
+   "url": "http://127.0.0.1:8451/v1",
+   "modelId": "jetjodh/sam3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_segmentation",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.camera": {
+   "id": "c1d6fcef-87b8-472e-ac69-b5b38d3e8e74",
+   "kind": "video",
+   "url": "http://127.0.0.1:8452/v1",
+   "modelId": "depth-anything/DA3-LARGE-1.1",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_depth",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.body_capture": {
+   "id": "a6b0e112-a5a6-4872-8135-446ca00d72a1",
+   "kind": "video",
+   "url": "http://127.0.0.1:8453/v1",
+   "modelId": "jetjodh/sam-3d-body-dinov3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_bodies",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  }
+ },
+ "requestedModelConfigIds": {},
+ "requires": [
+  "video.matting",
+  "video.camera",
+  "video.body_capture"
+ ],
+ "outputs": [
+  {
+   "id": "a1e343f4-caec-5ec9-9c2c-e2926b112c4f",
+   "kind": "video",
+   "name": "own-park-two-people-dog-blockout.mp4",
+   "type": "video/mp4",
+   "width": 480,
+   "height": 832,
+   "durationMs": 5167,
+   "title": "own-park-two-people-dog-blockout",
+   "canvasItemId": "ab2301a6-977b-56fe-b45f-1484ff35250e"
+  },
+  {
+   "id": "5952b207-3a4c-534d-a849-c39532da6f41",
+   "kind": "file",
+   "name": "own-park-two-people-dog-blockout-layout.json",
+   "type": "application/octet-stream",
+   "width": null,
+   "height": null,
+   "durationMs": null,
+   "title": "own-park-two-people-dog-blockout-layout",
+   "canvasItemId": "c3f3fe18-3a64-561f-9efb-0b549f62b3a7"
+  }
+ ],
+ "error": null,
+ "createdAt": "2026-12-04T12:07:01.937830+00:00",
+ "finishedAt": "2026-12-04T12:07:45.033071+00:00",
+ "revision": 20,
+ "workerId": "74ebd89a-ffc2-425b-a123-4f3c25bcbddd",
+ "localState": "stopped",
+ "cancelRequested": false,
+ "modelCalls": [
+  {
+   "id": "99d0131f-a0c4-53c9-8adb-42cdbbaa829e",
+   "capability": "video.matting",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "727fced9-152b-58bd-8fd3-908c0711e902",
+   "capability": "video.camera",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "34617f24-f008-5338-be32-62a47ca41479",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "86477023-3dc5-541b-b508-e7dfc86dd118",
+   "capability": "video.body_capture",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  }
+ ],
+ "canvas": null,
+ "sourceFingerprint": "sha256:d8cca987c9822cc83878e17714216f1b4a50365ffd825d95e36a277dd5e5ed81",
+ "sourceKind": "video",
+ "placement": "placed",
+ "draftSnapshot": null,
+ "draftBinding": null,
+ "sourceAssets": [
+  {
+   "assetId": "00aac0cb-9e24-5772-9b27-6f135b08847d",
+   "revision": 1,
+   "fingerprint": "sha256:d8cca987c9822cc83878e17714216f1b4a50365ffd825d95e36a277dd5e5ed81",
+   "kind": "video"
+  }
+ ],
+ "auxiliaryAssets": {},
+ "targetSnapshot": null,
+ "targetIntent": null,
+ "placementResponse": 200,
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "observedPhases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   1.6
+  ],
+  [
+   "正在跟踪人物",
+   2.6
+  ],
+  [
+   "正在估计相机和场景",
+   17.0
+  ],
+  [
+   "正在重建三维人体",
+   22.2
+  ],
+  [
+   "正在渲染白模",
+   31.5
+  ],
+  [
+   "正在保存结果",
+   42.8
+  ]
+ ],
+ "wallSeconds": 43.8
+}

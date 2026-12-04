@@ -1,0 +1,108 @@
+{
+ "name": "limit-2048-frames",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 133.7,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 854,
+  "height": 480,
+  "fps": "72/1",
+  "frames": 2001,
+  "duration": 27.792,
+  "audio": false
+ },
+ "sourceAsset": "5d24594c-94ad-52ed-acfa-0804d0817b9b",
+ "phases": [
+  [
+   "排队中",
+   1.0
+  ],
+  [
+   "准备素材",
+   1.5
+  ],
+  [
+   "正在整理视频",
+   3.0
+  ],
+  [
+   "正在跟踪人物",
+   7.6
+  ],
+  [
+   "正在估计相机和场景",
+   122.3
+  ],
+  [
+   "正在重建三维人体",
+   127.5
+  ],
+  [
+   "正在渲染白模",
+   128.0
+  ],
+  [
+   "正在保存结果",
+   132.6
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ]
+ ],
+ "placement": "pending",
+ "output": {
+  "width": 854,
+  "height": 480,
+  "fps": "72/1",
+  "frames": 2048,
+  "duration": 28.444,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "1432310c-c84c-51f6-9240-7675a2de1278",
+   "kind": "video",
+   "name": "own-pattern-variable-2048-frames-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-pattern-variable-2048-frames-blockout",
+   "canvasItemId": "c17853e8-a366-5201-88e0-474e031fe21b"
+  },
+  {
+   "id": "ddef8972-b2dd-5967-90e7-a0ac7956aea9",
+   "kind": "file",
+   "name": "own-pattern-variable-2048-frames-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-pattern-variable-2048-frames-blockout-layout",
+   "canvasItemId": "fa8e0f10-de8d-537e-8e63-c0ab911c1cf3"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": false,
+ "layout": {
+  "bytes": 463355,
+  "metersPerDepthUnit": null,
+  "estimatedFrames": 128,
+  "people": [],
+  "alignment": {
+   "samples": 0,
+   "correctionPercentiles": null
+  }
+ }
+}

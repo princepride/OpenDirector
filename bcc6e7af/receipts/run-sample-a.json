@@ -1,0 +1,126 @@
+{
+ "name": "sample-a",
+ "openDirectorHead": "bcc6e7afb7842f892ec8a1fe721af21ad7649701",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 40.1,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 1136,
+  "height": 476,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.184,
+  "audio": true
+ },
+ "sourceAsset": "d2829dc1-969c-53bf-bd4a-e9a4cd64ddfd",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   1.7
+  ],
+  [
+   "正在跟踪人物",
+   3.2
+  ],
+  [
+   "正在估计相机和场景",
+   14.5
+  ],
+  [
+   "正在重建三维人体",
+   18.6
+  ],
+  [
+   "正在渲染白模",
+   24.8
+  ],
+  [
+   "正在保存结果",
+   38.8
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 1136,
+  "height": 476,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.167,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "ba557993-3b2a-51fb-b425-66b5d54c3639",
+   "kind": "video",
+   "name": "sample-a-source-blockout.mp4",
+   "type": "video/mp4",
+   "title": "sample-a-source-blockout",
+   "canvasItemId": "d1ef55ae-53ff-5fcd-b2f6-988a84124173"
+  },
+  {
+   "id": "22cc0a7e-e3ae-5fbd-b133-0db7cb2a6ee5",
+   "kind": "file",
+   "name": "sample-a-source-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "sample-a-source-blockout-layout",
+   "canvasItemId": "4a48bd51-a410-5363-b06b-dd4cb66dff9c"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 545621,
+  "metersPerDepthUnit": 5.772196,
+  "estimatedFrames": 124,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    124
+   ]
+  ],
+  "alignment": {
+   "samples": 124,
+   "correctionPercentiles": {
+    "p10": 0.9105,
+    "p50": 1.0,
+    "p90": 1.2368
+   }
+  }
+ }
+}
