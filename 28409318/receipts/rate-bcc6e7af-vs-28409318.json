@@ -1,0 +1,133 @@
+{
+ "openDirectorHead": "28409318718236795730f737bb805baf3945ff31",
+ "compared": "media.processing.nominal_rate(frame_times(clip), container rate) at bcc6e7af and at this head, on every evidence clip",
+ "ffmpeg": "7.1.1",
+ "clips": [
+  {
+   "run": "sample-a",
+   "file": "sample-a-source.mp4",
+   "containerRate": 24.0,
+   "frames": 124,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": true
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": true
+   }
+  },
+  {
+   "run": "park",
+   "file": "own-park-two-people-dog.mp4",
+   "containerRate": 24.0,
+   "frames": 124,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": true
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": true
+   }
+  },
+  {
+   "run": "park-30s-720p",
+   "file": "own-park-30s-720p.mp4",
+   "containerRate": 24.0,
+   "frames": 720,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": true
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": true
+   }
+  },
+  {
+   "run": "refused-31s",
+   "file": "own-park-31s-720p.mp4",
+   "containerRate": 24.0,
+   "frames": 744,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": true
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": true
+   }
+  },
+  {
+   "run": "park-variable-rate",
+   "file": "own-park-variable-rate.mp4",
+   "containerRate": 24.0,
+   "frames": 49,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": false
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": false
+   }
+  },
+  {
+   "run": "refused-2049-frames",
+   "file": "own-pattern-variable-2049-frames.mp4",
+   "containerRate": 72.0,
+   "frames": 2001,
+   "bcc6e7af": {
+    "rate": 72.0,
+    "regular": false
+   },
+   "28409318": {
+    "rate": 72.0,
+    "regular": false
+   }
+  },
+  {
+   "run": "limit-2048-frames",
+   "file": "own-pattern-variable-2048-frames.mp4",
+   "containerRate": 72.0,
+   "frames": 2001,
+   "bcc6e7af": {
+    "rate": 72.0,
+    "regular": false
+   },
+   "28409318": {
+    "rate": 72.0,
+    "regular": false
+   }
+  },
+  {
+   "run": "park-one-late-frame",
+   "file": "own-park-one-late-frame.mp4",
+   "containerRate": 24.0,
+   "frames": 123,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": false
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": false
+   }
+  },
+  {
+   "run": "park-mkv",
+   "file": "own-park-two-people-dog.mkv",
+   "containerRate": 24.0,
+   "frames": 124,
+   "bcc6e7af": {
+    "rate": 24.0,
+    "regular": true
+   },
+   "28409318": {
+    "rate": 24.0,
+    "regular": true
+   }
+  }
+ ]
+}
