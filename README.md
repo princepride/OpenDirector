@@ -4,7 +4,9 @@ This branch holds no code. It carries the files of the pull request's evidence t
 comment (GitHub's attachment upload through the CLI takes images and video only): the full layout files the tool wrote,
 the full JSON receipts of every run, and checksums.
 
-One folder per reviewed head:
+One folder per reviewed head (the newest is the one the pull request body describes):
+
+- `39746682/`: same layout as below. `receipts/from-6f094aee/` holds the regeneration, motion and chat-turn records, which were made on 6f094aee and not rerun on 39746682.
 
 - `6f094aee/layouts/`: the layout file of each successful run, exactly as stored in the project (`<run>-layout.json`).
 - `6f094aee/receipts/`: run summaries (`run-*`), stored tool-task records (`tool-task-*`), measurements (`metrics-*`,

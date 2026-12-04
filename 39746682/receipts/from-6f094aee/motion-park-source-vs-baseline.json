@@ -1,0 +1,90 @@
+{
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "a": "own-park-two-people-dog.mp4",
+ "b": "park-baseline-no-reference.mp4",
+ "framesA": 124,
+ "framesB": 124,
+ "framesWithPersonInBoth": 113,
+ "framesWithPersonA": 113,
+ "framesWithPersonB": 124,
+ "boxIoU": {
+  "mean": 0.373,
+  "median": 0.376,
+  "min": 0.0
+ },
+ "centerOffsetX": {
+  "mean": 0.085,
+  "max": 0.407
+ },
+ "centerOffsetY": {
+  "mean": 0.07,
+  "max": 0.359
+ },
+ "perFrame": [
+  {
+   "frame": 0,
+   "iou": 0.222
+  },
+  {
+   "frame": 8,
+   "iou": 0.268
+  },
+  {
+   "frame": 16,
+   "iou": 0.289
+  },
+  {
+   "frame": 24,
+   "iou": 0.313
+  },
+  {
+   "frame": 32,
+   "iou": 0.389
+  },
+  {
+   "frame": 40,
+   "iou": 0.455
+  },
+  {
+   "frame": 48,
+   "iou": 0.432
+  },
+  {
+   "frame": 56,
+   "iou": 0.496
+  },
+  {
+   "frame": 64,
+   "iou": 0.378
+  },
+  {
+   "frame": 72,
+   "iou": 0.294
+  },
+  {
+   "frame": 80,
+   "iou": 0.002
+  },
+  {
+   "frame": 88,
+   "iou": 0.366
+  },
+  {
+   "frame": 96,
+   "iou": 0.352
+  },
+  {
+   "frame": 104,
+   "iou": 0.509
+  },
+  {
+   "frame": 112,
+   "iou": 0.0
+  },
+  {
+   "frame": 120,
+   "iou": null
+  }
+ ],
+ "note": "largest tracked person per frame; boxes normalized by each clip's own width and height"
+}

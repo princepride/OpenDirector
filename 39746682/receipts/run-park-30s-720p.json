@@ -1,0 +1,147 @@
+{
+ "name": "park-30s-720p",
+ "openDirectorHead": "39746682b8bd5a317b9fb3fc0734ddd1849c3424",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 225.0,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 720,
+  "height": 1248,
+  "fps": "24/1",
+  "frames": 720,
+  "duration": 30.0,
+  "audio": false
+ },
+ "sourceAsset": "cf4696a1-d49b-58a1-ab55-1996701b1568",
+ "phases": [
+  [
+   "排队中",
+   0.7
+  ],
+  [
+   "准备素材",
+   1.2
+  ],
+  [
+   "正在整理视频",
+   4.8
+  ],
+  [
+   "正在跟踪人物",
+   14.1
+  ],
+  [
+   "正在估计相机和场景",
+   94.9
+  ],
+  [
+   "正在重建三维人体",
+   102.3
+  ],
+  [
+   "正在渲染白模",
+   115.7
+  ],
+  [
+   "正在保存结果",
+   224.0
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "pending",
+ "output": {
+  "width": 720,
+  "height": 1248,
+  "fps": "24/1",
+  "frames": 720,
+  "duration": 30.0,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "a8a0fec9-ec37-5c5b-8bde-e06b2f98b9bf",
+   "kind": "video",
+   "name": "own-park-30s-720p-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-30s-720p-blockout",
+   "canvasItemId": "e1230c7e-52b6-5e44-a501-34a31ea8b8fd"
+  },
+  {
+   "id": "c45fab3a-a592-53b1-bbb0-a239e71d77c1",
+   "kind": "file",
+   "name": "own-park-30s-720p-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-30s-720p-blockout-layout",
+   "canvasItemId": "02906981-505a-50a1-bca2-7b47e2334b39"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 5355969,
+  "metersPerDepthUnit": 9.999248,
+  "estimatedFrames": 120,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    665
+   ],
+   [
+    1,
+    "#296bdb",
+    588
+   ]
+  ],
+  "alignment": {
+   "samples": 209,
+   "correctionPercentiles": {
+    "p10": 0.9814,
+    "p50": 1.0,
+    "p90": 1.0583
+   }
+  }
+ }
+}

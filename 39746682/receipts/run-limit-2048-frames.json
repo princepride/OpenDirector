@@ -1,0 +1,104 @@
+{
+ "name": "limit-2048-frames",
+ "openDirectorHead": "39746682b8bd5a317b9fb3fc0734ddd1849c3424",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 139.4,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 854,
+  "height": 480,
+  "fps": "72/1",
+  "frames": 2001,
+  "duration": 27.792,
+  "audio": false
+ },
+ "sourceAsset": "a130b1d8-4a5c-553b-bd67-19821fff071a",
+ "phases": [
+  [
+   "排队中",
+   0.7
+  ],
+  [
+   "准备素材",
+   2.2
+  ],
+  [
+   "正在整理视频",
+   3.7
+  ],
+  [
+   "正在跟踪人物",
+   11.0
+  ],
+  [
+   "正在估计相机和场景",
+   128.0
+  ],
+  [
+   "正在渲染白模",
+   133.7
+  ],
+  [
+   "正在保存结果",
+   138.4
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ]
+ ],
+ "placement": "pending",
+ "output": {
+  "width": 854,
+  "height": 480,
+  "fps": "72/1",
+  "frames": 2048,
+  "duration": 28.444,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "afb1ae54-608b-58d6-b56a-36731943ad03",
+   "kind": "video",
+   "name": "own-pattern-variable-2048-frames-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-pattern-variable-2048-frames-blockout",
+   "canvasItemId": "1e2727ba-61e4-52b3-a35e-88a514cd3b75"
+  },
+  {
+   "id": "fc9a7ca9-babe-5934-ae4d-e92c0399d6b9",
+   "kind": "file",
+   "name": "own-pattern-variable-2048-frames-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-pattern-variable-2048-frames-blockout-layout",
+   "canvasItemId": "8a0989fd-84b6-5437-a291-6dd8bcb6c15e"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": false,
+ "layout": {
+  "bytes": 463355,
+  "metersPerDepthUnit": null,
+  "estimatedFrames": 128,
+  "people": [],
+  "alignment": {
+   "samples": 0,
+   "correctionPercentiles": null
+  }
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "openDirectorHead": "39746682b8bd5a317b9fb3fc0734ddd1849c3424",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "name": "park",
+ "frames": 124,
+ "fps": 24.0,
+ "size": [
+  480,
+  832
+ ],
+ "silhouetteIoU": {
+  "union": {
+   "n": 113,
+   "mean": 0.85,
+   "median": 0.852,
+   "p10": 0.83,
+   "min": 0.015
+  },
+  "perPerson": {
+   "0": {
+    "n": 113,
+    "mean": 0.887,
+    "median": 0.897,
+    "p10": 0.874,
+    "min": 0.015
+   },
+   "1": {
+    "n": 98,
+    "mean": 0.797,
+    "median": 0.827,
+    "p10": 0.711,
+    "min": 0.059
+   }
+  }
+ },
+ "keypointsInsideSourceMask": {
+  "n": 209,
+  "mean": 0.985,
+  "median": 1.0,
+  "p10": 1.0,
+  "min": 0.0
+ },
+ "boxTrack": {
+  "framesWithPersonInBoth": 113,
+  "framesWithPersonSource": 113,
+  "framesWithPersonBlockout": 113,
+  "iou": {
+   "n": 113,
+   "mean": 0.724,
+   "median": 0.741,
+   "p10": 0.352,
+   "min": 0.003
+  }
+ },
+ "eventTiming": {
+  "firstSeen": {
+   "source": 0,
+   "blockout": 0,
+   "frames": 0
+  },
+  "lastSeen": {
+   "source": 112,
+   "blockout": 112,
+   "frames": 0
+  },
+  "seriesLag": {
+   "centerX": {
+    "bestShiftFrames": 0,
+    "correlationAtBest": 0.874,
+    "correlationAtZero": 0.874
+   },
+   "centerY": {
+    "bestShiftFrames": -12,
+    "correlationAtBest": -0.013,
+    "correlationAtZero": -0.063
+   },
+   "width": {
+    "bestShiftFrames": 0,
+    "correlationAtBest": 0.839,
+    "correlationAtZero": 0.839
+   },
+   "height": {
+    "bestShiftFrames": -12,
+    "correlationAtBest": 0.533,
+    "correlationAtZero": 0.381
+   }
+  }
+ },
+ "cameraPath": {
+  "unit": "meter",
+  "pathLength": 0.342,
+  "maxDistanceFromStart": 0.036,
+  "maxRotationFromStartDegrees": 0.36,
+  "maxStepPerFrame": 0.0155,
+  "maxRotationPerFrameDegrees": 0.191,
+  "medianRotationPerFrameDegrees": 0.0
+ },
+ "scale": {
+  "metersPerDepthUnit": 10.082762,
+  "samples": 210,
+  "correctionPercentiles": {
+   "p10": 0.9616,
+   "p50": 1.0,
+   "p90": 1.0531
+  }
+ },
+ "perFrameUnionIoU": [
+  0.838,
+  0.836,
+  0.842,
+  0.836,
+  0.838,
+  0.84,
+  0.84,
+  0.845,
+  0.842,
+  0.837,
+  0.833,
+  0.825,
+  0.83,
+  0.827,
+  0.84,
+  0.831,
+  0.839,
+  0.843,
+  0.832,
+  0.829,
+  0.839,
+  0.848,
+  0.854,
+  0.849,
+  0.852,
+  0.858,
+  0.857,
+  0.855,
+  0.854,
+  0.859,
+  0.856,
+  0.846,
+  0.855,
+  0.845,
+  0.845,
+  0.832,
+  0.827,
+  0.83,
+  0.836,
+  0.837,
+  0.851,
+  0.847,
+  0.856,
+  0.857,
+  0.859,
+  0.861,
+  0.865,
+  0.866,
+  0.865,
+  0.863,
+  0.858,
+  0.863,
+  0.865,
+  0.866,
+  0.87,
+  0.864,
+  0.861,
+  0.852,
+  0.85,
+  0.844,
+  0.833,
+  0.837,
+  0.832,
+  0.84,
+  0.839,
+  0.843,
+  0.843,
+  0.846,
+  0.852,
+  0.862,
+  0.868,
+  0.868,
+  0.874,
+  0.875,
+  0.879,
+  0.876,
+  0.886,
+  0.885,
+  0.884,
+  0.886,
+  0.906,
+  0.893,
+  0.884,
+  0.873,
+  0.859,
+  0.844,
+  0.828,
+  0.827,
+  0.826,
+  0.841,
+  0.842,
+  0.848,
+  0.88,
+  0.884,
+  0.893,
+  0.886,
+  0.923,
+  0.922,
+  0.918,
+  0.916,
+  0.917,
+  0.912,
+  0.901,
+  0.896,
+  0.899,
+  0.911,
+  0.9,
+  0.894,
+  0.839,
+  0.811,
+  0.774,
+  0.804,
+  0.015
+ ]
+}

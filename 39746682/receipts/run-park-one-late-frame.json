@@ -1,0 +1,131 @@
+{
+ "name": "park-one-late-frame",
+ "openDirectorHead": "39746682b8bd5a317b9fb3fc0734ddd1849c3424",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 44.8,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 123,
+  "duration": 5.125,
+  "audio": false
+ },
+ "sourceAsset": "09baf272-e854-5a4e-ae5f-0812153e8ab7",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "准备素材",
+   1.1
+  ],
+  [
+   "正在整理视频",
+   2.1
+  ],
+  [
+   "正在跟踪人物",
+   4.7
+  ],
+  [
+   "正在估计相机和场景",
+   17.5
+  ],
+  [
+   "正在重建三维人体",
+   22.7
+  ],
+  [
+   "正在渲染白模",
+   33.5
+  ],
+  [
+   "正在保存结果",
+   43.8
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 123,
+  "duration": 5.125,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "28c66d8b-5c84-5cd7-bd01-37a5d62f293a",
+   "kind": "video",
+   "name": "own-park-one-late-frame-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-one-late-frame-blockout",
+   "canvasItemId": "62e5f491-4c63-55bd-9037-b5a3b4e696c7"
+  },
+  {
+   "id": "e8c612c4-ec38-5de5-bdf0-e6d5eddde378",
+   "kind": "file",
+   "name": "own-park-one-late-frame-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-one-late-frame-blockout-layout",
+   "canvasItemId": "2075b491-63ac-58c7-89ad-4df12893a718"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 903942,
+  "metersPerDepthUnit": 9.714952,
+  "estimatedFrames": 123,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    113
+   ],
+   [
+    1,
+    "#296bdb",
+    98
+   ]
+  ],
+  "alignment": {
+   "samples": 210,
+   "correctionPercentiles": {
+    "p10": 0.9536,
+    "p50": 1.0,
+    "p90": 1.0604
+   }
+  }
+ }
+}

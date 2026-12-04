@@ -1,0 +1,144 @@
+{
+ "name": "park-variable-rate",
+ "openDirectorHead": "39746682b8bd5a317b9fb3fc0734ddd1849c3424",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 50.7,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 49,
+  "duration": 4.792,
+  "audio": false
+ },
+ "sourceAsset": "7fd4164c-0735-58b8-bfc8-9e2b06404548",
+ "phases": [
+  [
+   "排队中",
+   0.7
+  ],
+  [
+   "准备素材",
+   1.2
+  ],
+  [
+   "正在整理视频",
+   1.7
+  ],
+  [
+   "正在跟踪人物",
+   3.8
+  ],
+  [
+   "正在估计相机和场景",
+   18.1
+  ],
+  [
+   "正在重建三维人体",
+   23.3
+  ],
+  [
+   "正在渲染白模",
+   36.7
+  ],
+  [
+   "正在保存结果",
+   50.2
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 121,
+  "duration": 5.042,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "1f2446bf-43b2-5e80-9b26-05cd9c1466f4",
+   "kind": "video",
+   "name": "own-park-variable-rate-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-variable-rate-blockout",
+   "canvasItemId": "39ebb93a-7bd9-5e96-b0f1-e24601d0a701"
+  },
+  {
+   "id": "2ccacf98-156b-5caf-9ac4-1a0410a56eae",
+   "kind": "file",
+   "name": "own-park-variable-rate-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-variable-rate-blockout-layout",
+   "canvasItemId": "5200cda2-f1b9-5f6d-b023-562c3a4790a6"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": false,
+ "layout": {
+  "bytes": 1338536,
+  "metersPerDepthUnit": 9.418217,
+  "estimatedFrames": 121,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    116
+   ],
+   [
+    1,
+    "#296bdb",
+    101
+   ],
+   [
+    2,
+    "#edad1a",
+    100
+   ]
+  ],
+  "alignment": {
+   "samples": 220,
+   "correctionPercentiles": {
+    "p10": 0.9439,
+    "p50": 1.0,
+    "p90": 1.0986
+   }
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "name": "park-baseline-no-reference",
+ "prompt": "Follow the motion, timing and camera of the reference video exactly. The blue figure is the astronaut in the white space suit from the reference image, and the red figure is a man in a yellow raincoat. The astronaut walks along a paved park path toward the camera while the man jogs up from behind and passes close to the camera. Bare trees, overcast daylight, realistic.",
+ "parameters": {
+  "generateAudio": true,
+  "videoMode": "reference",
+  "durationSeconds": 5.0,
+  "aspectRatio": "9:16",
+  "resolution": "auto"
+ },
+ "references": 1,
+ "status": "succeeded",
+ "wallSeconds": 11.2,
+ "model": {
+  "id": "9e0c7b51-cdf4-4f0c-bdd9-3c015e9b77e4",
+  "kind": "video",
+  "modelId": "Pika-Labs/Pika-H3-Flex-Turbo-8step-HD",
+  "url": "http://127.0.0.1:8101/v1",
+  "protocol": "vllm_omni",
+  "videoAdapter": "fasth3",
+  "connectionType": "self_hosted"
+ },
+ "externalTaskId": "video_gen_470f92730fe54ccabe84c8c5aa0b123b",
+ "error": null,
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.175,
+  "audio": true
+ }
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "kind": "video",
+  "modelId": "jetjodh/sam3",
+  "url": "http://127.0.0.1:8451/v1",
+  "protocol": "vllm_omni_segmentation",
+  "connectionType": "self_hosted"
+ }
+]

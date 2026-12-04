@@ -1,0 +1,35 @@
+{
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "name": "sample-a-baseline-no-reference",
+ "prompt": "Follow the motion, timing and camera of the reference video exactly. The red figure is the firefighter from the reference image, in a bright yellow jacket with reflective stripes and a red helmet. He hurries down a white spiral staircase, crosses a modern living room at night and comes around a dining table toward the camera, raising a flashlight. Realistic film look, handheld camera.",
+ "parameters": {
+  "generateAudio": true,
+  "videoMode": "reference",
+  "durationSeconds": 5.0,
+  "aspectRatio": "16:9",
+  "resolution": "auto"
+ },
+ "references": 1,
+ "status": "succeeded",
+ "wallSeconds": 10.6,
+ "model": {
+  "id": "9e0c7b51-cdf4-4f0c-bdd9-3c015e9b77e4",
+  "kind": "video",
+  "modelId": "Pika-Labs/Pika-H3-Flex-Turbo-8step-HD",
+  "url": "http://127.0.0.1:8101/v1",
+  "protocol": "vllm_omni",
+  "videoAdapter": "fasth3",
+  "connectionType": "self_hosted"
+ },
+ "externalTaskId": "video_gen_e6c5a886103d46798ab0a5ef25673368",
+ "error": null,
+ "output": {
+  "width": 832,
+  "height": 480,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.175,
+  "audio": true
+ }
+}
