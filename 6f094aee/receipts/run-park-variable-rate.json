@@ -1,0 +1,140 @@
+{
+ "name": "park-variable-rate",
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 39.7,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 49,
+  "duration": 4.792,
+  "audio": false
+ },
+ "sourceAsset": "63344a01-4195-509b-839b-bd63d924242c",
+ "phases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "正在整理视频",
+   1.1
+  ],
+  [
+   "正在跟踪人物",
+   2.7
+  ],
+  [
+   "正在估计相机和场景",
+   10.9
+  ],
+  [
+   "正在重建三维人体",
+   15.3
+  ],
+  [
+   "正在渲染白模",
+   26.7
+  ],
+  [
+   "正在保存结果",
+   38.1
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 480,
+  "height": 832,
+  "fps": "24/1",
+  "frames": 121,
+  "duration": 5.042,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "1a3f0ab2-d3e6-5dd4-97ac-ee1480474105",
+   "kind": "video",
+   "name": "own-park-variable-rate-blockout.mp4",
+   "type": "video/mp4",
+   "title": "own-park-variable-rate-blockout",
+   "canvasItemId": "d846bfbd-bcfa-503b-b0c1-4ea68f19954a"
+  },
+  {
+   "id": "511f2a76-3831-5e0b-b13f-865b8f4dc460",
+   "kind": "file",
+   "name": "own-park-variable-rate-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "own-park-variable-rate-blockout-layout",
+   "canvasItemId": "fa59bd1b-42f8-52cf-a91d-450f6937498f"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": false,
+ "layout": {
+  "bytes": 1338165,
+  "metersPerDepthUnit": 9.418218,
+  "estimatedFrames": 121,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    116
+   ],
+   [
+    1,
+    "#296bdb",
+    101
+   ],
+   [
+    2,
+    "#edad1a",
+    100
+   ]
+  ],
+  "alignment": {
+   "samples": 220,
+   "correctionPercentiles": {
+    "p10": 0.9439,
+    "p50": 1.0,
+    "p90": 1.0986
+   }
+  }
+ }
+}

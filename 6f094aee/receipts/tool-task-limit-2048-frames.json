@@ -1,0 +1,167 @@
+{
+ "schemaVersion": 1,
+ "id": "c465c5ba-8835-4ae6-902b-c30fd2f63c58",
+ "projectId": "89ae7600-20fc-4921-96e5-3642b64876af",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "phase": null,
+ "sourceAssetIds": [
+  "de7e059a-81b5-5cce-9cba-8f406489af93"
+ ],
+ "maskAssetId": null,
+ "annotationAssetId": null,
+ "boxes": [],
+ "parameters": {},
+ "modelConfigIds": {
+  "video.matting": "37f1d7cc-43eb-45db-848b-dd6cf2ac7cf9",
+  "video.camera": "407de1c8-ccb7-44ba-b7c0-4b6960992531",
+  "video.body_capture": "fdef3f80-1f88-42e5-bef8-d3322a3550e6"
+ },
+ "modelSnapshots": {
+  "video.matting": {
+   "id": "37f1d7cc-43eb-45db-848b-dd6cf2ac7cf9",
+   "kind": "video",
+   "url": "http://127.0.0.1:8451/v1",
+   "modelId": "jetjodh/sam3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_segmentation",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.camera": {
+   "id": "407de1c8-ccb7-44ba-b7c0-4b6960992531",
+   "kind": "video",
+   "url": "http://127.0.0.1:8452/v1",
+   "modelId": "depth-anything/DA3-LARGE-1.1",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_depth",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.body_capture": {
+   "id": "fdef3f80-1f88-42e5-bef8-d3322a3550e6",
+   "kind": "video",
+   "url": "http://127.0.0.1:8453/v1",
+   "modelId": "jetjodh/sam-3d-body-dinov3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_bodies",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  }
+ },
+ "requestedModelConfigIds": {},
+ "requires": [
+  "video.matting",
+  "video.camera",
+  "video.body_capture"
+ ],
+ "outputs": [
+  {
+   "id": "e4e240e6-75b8-54e2-9914-d37c1e21d2aa",
+   "kind": "video",
+   "name": "own-pattern-variable-2048-frames-blockout.mp4",
+   "type": "video/mp4",
+   "width": 854,
+   "height": 480,
+   "durationMs": 28444,
+   "title": "own-pattern-variable-2048-frames-blockout",
+   "canvasItemId": "984da080-e66f-528a-9ee0-45f3c50bb52b"
+  },
+  {
+   "id": "17f7e406-12dd-540e-8998-3551f249e7a3",
+   "kind": "file",
+   "name": "own-pattern-variable-2048-frames-blockout-layout.json",
+   "type": "application/octet-stream",
+   "width": null,
+   "height": null,
+   "durationMs": null,
+   "title": "own-pattern-variable-2048-frames-blockout-layout",
+   "canvasItemId": "55043b64-8fc8-55e3-b9cd-511b4db6b782"
+  }
+ ],
+ "error": null,
+ "createdAt": "2026-12-04T07:11:52.484407+00:00",
+ "finishedAt": "2026-12-04T07:13:22.050576+00:00",
+ "revision": 15,
+ "workerId": "9d6970cd-6295-4914-a354-7ab9a932b114",
+ "localState": "stopped",
+ "cancelRequested": false,
+ "modelCalls": [
+  {
+   "id": "fc971838-7d3b-5557-aca0-c2242bf0caf7",
+   "capability": "video.matting",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  },
+  {
+   "id": "fc6c08f2-a43e-5a2d-b9b0-ec7c5ea0f500",
+   "capability": "video.camera",
+   "kind": "request",
+   "state": "succeeded",
+   "externalTaskId": null,
+   "cancellation": "not_requested"
+  }
+ ],
+ "canvas": null,
+ "sourceFingerprint": "sha256:c237888575851a90b160813bdc1f20c42eae8db3f200820851d10fd8a6c51651",
+ "sourceKind": "video",
+ "placement": "pending",
+ "draftSnapshot": null,
+ "draftBinding": null,
+ "sourceAssets": [
+  {
+   "assetId": "de7e059a-81b5-5cce-9cba-8f406489af93",
+   "revision": 1,
+   "fingerprint": "sha256:c237888575851a90b160813bdc1f20c42eae8db3f200820851d10fd8a6c51651",
+   "kind": "video"
+  }
+ ],
+ "auxiliaryAssets": {},
+ "targetSnapshot": null,
+ "targetIntent": null,
+ "placementResponse": 409,
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "observedPhases": [
+  [
+   "排队中",
+   0.6
+  ],
+  [
+   "正在整理视频",
+   1.1
+  ],
+  [
+   "正在跟踪人物",
+   6.2
+  ],
+  [
+   "正在估计相机和场景",
+   80.6
+  ],
+  [
+   "正在重建三维人体",
+   84.7
+  ],
+  [
+   "正在渲染白模",
+   85.2
+  ],
+  [
+   "正在保存结果",
+   89.3
+  ]
+ ],
+ "wallSeconds": 90.4
+}

@@ -1,0 +1,23 @@
+[
+ {
+  "kind": "video",
+  "modelId": "jetjodh/sam3",
+  "url": "http://127.0.0.1:8451/v1",
+  "protocol": "vllm_omni_segmentation",
+  "connectionType": "self_hosted"
+ },
+ {
+  "kind": "video",
+  "modelId": "depth-anything/DA3-LARGE-1.1",
+  "url": "http://127.0.0.1:8452/v1",
+  "protocol": "vllm_omni_depth",
+  "connectionType": "self_hosted"
+ },
+ {
+  "kind": "video",
+  "modelId": "jetjodh/sam-3d-body-dinov3",
+  "url": "http://127.0.0.1:8453/v1",
+  "protocol": "vllm_omni_bodies",
+  "connectionType": "self_hosted"
+ }
+]

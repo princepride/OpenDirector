@@ -1,0 +1,18 @@
+# Evidence files for ThinkFlowLab/OpenDirector#664 (video blockout)
+
+This branch holds no code. It carries the files of the pull request's evidence that cannot be attached to a pull request
+comment (GitHub's attachment upload through the CLI takes images and video only): the full layout files the tool wrote,
+the full JSON receipts of every run, and checksums.
+
+One folder per reviewed head:
+
+- `6f094aee/layouts/`: the layout file of each successful run, exactly as stored in the project (`<run>-layout.json`).
+- `6f094aee/receipts/`: run summaries (`run-*`), stored tool-task records (`tool-task-*`), measurements (`metrics-*`,
+  `motion-*`, `sam3/`), regeneration records (`regen-*`), memory readings (`rss-*`), the model configurations before and
+  after the settings form (`model-configs-*`), the agent-tool, CLI and chat-turn records, and the CLI terminal transcript.
+  The home directory is written as `~`; nothing else is changed.
+- `6f094aee/SHA256SUMS-files.txt`: SHA-256 of every file under `layouts/` and `receipts/`.
+- `6f094aee/SHA256SUMS-attachments.txt`: SHA-256 of every video and image attached to the pull request for that head,
+  under the file names used in the pull request body.
+
+Each layout belongs to the output video of the same run; the pull request body's table gives the pairs.

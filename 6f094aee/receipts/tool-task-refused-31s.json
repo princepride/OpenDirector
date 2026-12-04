@@ -1,0 +1,106 @@
+{
+ "schemaVersion": 1,
+ "id": "d1a6df1f-b552-4f89-8cfd-b08a0e8121bd",
+ "projectId": "89ae7600-20fc-4921-96e5-3642b64876af",
+ "tool": "video-blockout",
+ "status": "failed",
+ "phase": null,
+ "sourceAssetIds": [
+  "2a575953-2014-5cb4-812a-87fd6c11b5ab"
+ ],
+ "maskAssetId": null,
+ "annotationAssetId": null,
+ "boxes": [],
+ "parameters": {},
+ "modelConfigIds": {
+  "video.matting": "37f1d7cc-43eb-45db-848b-dd6cf2ac7cf9",
+  "video.camera": "407de1c8-ccb7-44ba-b7c0-4b6960992531",
+  "video.body_capture": "fdef3f80-1f88-42e5-bef8-d3322a3550e6"
+ },
+ "modelSnapshots": {
+  "video.matting": {
+   "id": "37f1d7cc-43eb-45db-848b-dd6cf2ac7cf9",
+   "kind": "video",
+   "url": "http://127.0.0.1:8451/v1",
+   "modelId": "jetjodh/sam3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_segmentation",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.camera": {
+   "id": "407de1c8-ccb7-44ba-b7c0-4b6960992531",
+   "kind": "video",
+   "url": "http://127.0.0.1:8452/v1",
+   "modelId": "depth-anything/DA3-LARGE-1.1",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_depth",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  },
+  "video.body_capture": {
+   "id": "fdef3f80-1f88-42e5-bef8-d3322a3550e6",
+   "kind": "video",
+   "url": "http://127.0.0.1:8453/v1",
+   "modelId": "jetjodh/sam-3d-body-dinov3",
+   "connectionType": "self_hosted",
+   "protocol": "vllm_omni_bodies",
+   "authMode": "none",
+   "proxyMode": "direct",
+   "inputModalities": null,
+   "videoAdapter": "auto",
+   "videoCapabilities": null
+  }
+ },
+ "requestedModelConfigIds": {},
+ "requires": [
+  "video.matting",
+  "video.camera",
+  "video.body_capture"
+ ],
+ "outputs": [],
+ "error": "视频脱模需要不超过 30 秒的素材，请先裁剪视频。",
+ "createdAt": "2026-12-04T07:10:37.609793+00:00",
+ "finishedAt": "2026-12-04T07:10:38.007329+00:00",
+ "revision": 4,
+ "workerId": "9d6970cd-6295-4914-a354-7ab9a932b114",
+ "localState": "stopped",
+ "cancelRequested": false,
+ "modelCalls": [],
+ "canvas": null,
+ "sourceFingerprint": "sha256:4707db19dc759e005508e43caae9d379ad63a13a4dc8fb95030cfd4775b4bed4",
+ "sourceKind": "video",
+ "placement": "unplaced",
+ "draftSnapshot": null,
+ "draftBinding": null,
+ "sourceAssets": [
+  {
+   "assetId": "2a575953-2014-5cb4-812a-87fd6c11b5ab",
+   "revision": 1,
+   "fingerprint": "sha256:4707db19dc759e005508e43caae9d379ad63a13a4dc8fb95030cfd4775b4bed4",
+   "kind": "video"
+  }
+ ],
+ "auxiliaryAssets": {},
+ "targetSnapshot": null,
+ "targetIntent": null,
+ "errorDetails": {
+  "code": "tool_blockout_duration",
+  "params": {}
+ },
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "observedPhases": [
+  [
+   "排队中",
+   0.7
+  ]
+ ],
+ "wallSeconds": 1.2
+}

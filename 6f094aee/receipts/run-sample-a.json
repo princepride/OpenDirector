@@ -1,0 +1,122 @@
+{
+ "name": "sample-a",
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "openDirectorWorktree": "~/od-worktrees/video-blockout-3d",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "vllmOmniTree": "~/vo-worktrees/main-merged",
+ "tool": "video-blockout",
+ "status": "succeeded",
+ "wallSeconds": 31.1,
+ "error": null,
+ "errorDetails": null,
+ "source": {
+  "width": 1136,
+  "height": 476,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.184,
+  "audio": true
+ },
+ "sourceAsset": "2d78349a-a90b-5791-b2ca-9916ad2425f4",
+ "phases": [
+  [
+   "排队中",
+   0.7
+  ],
+  [
+   "正在整理视频",
+   1.3
+  ],
+  [
+   "正在跟踪人物",
+   2.8
+  ],
+  [
+   "正在估计相机和场景",
+   9.5
+  ],
+  [
+   "正在重建三维人体",
+   12.6
+  ],
+  [
+   "正在渲染白模",
+   17.7
+  ],
+  [
+   "正在保存结果",
+   30.6
+  ]
+ ],
+ "modelCalls": [
+  [
+   "video.matting",
+   "succeeded"
+  ],
+  [
+   "video.camera",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ],
+  [
+   "video.body_capture",
+   "succeeded"
+  ]
+ ],
+ "placement": "placed",
+ "output": {
+  "width": 1136,
+  "height": 476,
+  "fps": "24/1",
+  "frames": 124,
+  "duration": 5.167,
+  "audio": false
+ },
+ "outputs": [
+  {
+   "id": "b7f32167-f158-5489-b0d5-804d06b47def",
+   "kind": "video",
+   "name": "sample-a-source-blockout.mp4",
+   "type": "video/mp4",
+   "title": "sample-a-source-blockout",
+   "canvasItemId": "7471d455-7a80-52f3-a050-a381a15f5c43"
+  },
+  {
+   "id": "3454af62-85c2-51a4-82b0-40827a8c57fe",
+   "kind": "file",
+   "name": "sample-a-source-blockout-layout.json",
+   "type": "application/octet-stream",
+   "title": "sample-a-source-blockout-layout",
+   "canvasItemId": "bc551271-7c87-5668-b742-2d8b219f776e"
+  }
+ ],
+ "models": {
+  "video.matting": "jetjodh/sam3",
+  "video.camera": "depth-anything/DA3-LARGE-1.1",
+  "video.body_capture": "jetjodh/sam-3d-body-dinov3"
+ },
+ "aligned": true,
+ "layout": {
+  "bytes": 545612,
+  "metersPerDepthUnit": 5.772197,
+  "estimatedFrames": 124,
+  "people": [
+   [
+    0,
+    "#db2b1f",
+    124
+   ]
+  ],
+  "alignment": {
+   "samples": 124,
+   "correctionPercentiles": {
+    "p10": 0.9105,
+    "p50": 1.0,
+    "p90": 1.2368
+   }
+  }
+ }
+}

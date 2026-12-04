@@ -1,0 +1,71 @@
+{
+ "openDirectorHead": "6f094aeefb1830f3c5654039f21dde24982812d2",
+ "vllmOmniHead": "67cf3b9a494d7d40ab424b36f79b09d168dcc235",
+ "project": "11bddfc7-8308-41af-97ae-3259d5a4c3dd",
+ "canvasItems": [
+  {
+   "id": "7f674145-d5b8-4d53-ad19-4ad6d1653762",
+   "type": null,
+   "assetId": null,
+   "title": "own-park-two-people-dog.mp4",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "ab7f47e3-dfa8-428c-b055-ea4a4d21cab7",
+   "type": null,
+   "assetId": null,
+   "title": "sample-a-source.mp4",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "d3ff238d-5218-5838-bd10-94804058419c",
+   "type": null,
+   "assetId": null,
+   "title": "own-park-two-people-dog-blockout",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "a044708e-93b6-50e3-9029-e2e9ca5fd3c6",
+   "type": null,
+   "assetId": null,
+   "title": "own-park-two-people-dog-blockout-layout",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "b481d783-ae25-5686-9fef-e653f3e725d0",
+   "type": null,
+   "assetId": null,
+   "title": "sample-a-source-blockout",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "6ca98b38-8975-54af-b9df-0947ecbceec9",
+   "type": null,
+   "assetId": null,
+   "title": "sample-a-source-blockout-layout",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "99dd61b1-b09f-5175-927b-0f97cba3f568",
+   "type": null,
+   "assetId": null,
+   "title": "sample-a-source-blockout 2",
+   "x": null,
+   "y": null
+  },
+  {
+   "id": "09dc2bef-9ed4-592b-8add-49add4612c8d",
+   "type": null,
+   "assetId": null,
+   "title": "sample-a-source-blockout-layout 2",
+   "x": null,
+   "y": null
+  }
+ ]
+}
