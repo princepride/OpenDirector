@@ -1,0 +1,79 @@
+{
+ "openDirectorHead": "8f625ec27c32f325d0ca4c0e93b361b5aba4e399",
+ "compared": "media.processing.nominal_rate at 39746682 and at this head",
+ "ffmpeg": "7.1.1",
+ "clips": [
+  {
+   "run": "sample-a",
+   "file": "sample-a-source.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/12288",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "park",
+   "file": "own-park-two-people-dog.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/12288",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "park-30s-720p",
+   "file": "own-park-30s-720p.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/12288",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "refused-31s",
+   "file": "own-park-31s-720p.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/12288",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "park-variable-rate",
+   "file": "own-park-variable-rate.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/12288",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "refused-2049-frames",
+   "file": "own-pattern-variable-2049-frames.mp4",
+   "containerRate": 72.0,
+   "timeBase": "1/18432",
+   "rate39746682": 72.0,
+   "rate8f625ec2": 72.0
+  },
+  {
+   "run": "limit-2048-frames",
+   "file": "own-pattern-variable-2048-frames.mp4",
+   "containerRate": 72.0,
+   "timeBase": "1/18432",
+   "rate39746682": 72.0,
+   "rate8f625ec2": 72.0
+  },
+  {
+   "run": "park-one-late-frame",
+   "file": "own-park-one-late-frame.mp4",
+   "containerRate": 24.0,
+   "timeBase": "1/19200",
+   "rate39746682": 24.0,
+   "rate8f625ec2": 24.0
+  },
+  {
+   "run": "park-mkv",
+   "file": "own-park-two-people-dog.mkv",
+   "containerRate": 24.0,
+   "timeBase": "1/1000",
+   "rate39746682": 24.39,
+   "rate8f625ec2": 24.0
+  }
+ ]
+}

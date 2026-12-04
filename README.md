@@ -6,6 +6,9 @@ the full JSON receipts of every run, and checksums.
 
 One folder per reviewed head (the newest is the one the pull request body describes):
 
+- `8f625ec2/`: the frame-rate fix only. `receipts/rate-39746682-vs-8f625ec2.json` gives the rate both heads measure on every
+  evidence clip; `run-park-mkv.json`, `tool-task-park-mkv.json` and `layouts/park-mkv-layout.json` are the park clip remuxed
+  into Matroska (1 ms timestamps) run on real services. All other evidence is in `39746682/`.
 - `39746682/`: same layout as below. `receipts/from-6f094aee/` holds the regeneration, motion and chat-turn records, which were made on 6f094aee and not rerun on 39746682.
 
 - `6f094aee/layouts/`: the layout file of each successful run, exactly as stored in the project (`<run>-layout.json`).
