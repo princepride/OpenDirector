@@ -1,5 +1,5 @@
 {
- "openDirectorHead": "28409318718236795730f737bb805baf3945ff31",
+ "openDirectorHead": "9726bd678a4b63f56aa5d9864cb886be16859bbc",
  "compared": "media.processing.nominal_rate(frame_times(clip), container rate) at bcc6e7af and at this head, on every evidence clip",
  "ffmpeg": "7.1.1",
  "clips": [
@@ -12,7 +12,7 @@
     "rate": 24.0,
     "regular": true
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": true
    }
@@ -26,7 +26,7 @@
     "rate": 24.0,
     "regular": true
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": true
    }
@@ -40,7 +40,7 @@
     "rate": 24.0,
     "regular": true
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": true
    }
@@ -54,7 +54,7 @@
     "rate": 24.0,
     "regular": true
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": true
    }
@@ -68,7 +68,7 @@
     "rate": 24.0,
     "regular": false
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": false
    }
@@ -82,7 +82,7 @@
     "rate": 72.0,
     "regular": false
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 72.0,
     "regular": false
    }
@@ -96,7 +96,7 @@
     "rate": 72.0,
     "regular": false
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 72.0,
     "regular": false
    }
@@ -110,7 +110,7 @@
     "rate": 24.0,
     "regular": false
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": false
    }
@@ -124,7 +124,7 @@
     "rate": 24.0,
     "regular": true
    },
-   "28409318": {
+   "9726bd67": {
     "rate": 24.0,
     "regular": true
    }

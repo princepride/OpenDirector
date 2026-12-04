@@ -6,7 +6,7 @@ the full JSON receipts of every run, and checksums.
 
 One folder per reviewed head (the newest is the one the pull request body describes):
 
-- `28409318/`: `receipts/rate-bcc6e7af-vs-28409318.json`, the rate and constant-rate decision both heads make on every evidence
+- `9726bd67/`: `receipts/rate-bcc6e7af-vs-9726bd67.json`, the rate and constant-rate decision both heads make on every evidence
   clip (identical); all other evidence for that head is in `bcc6e7af/`.
 - `bcc6e7af/`: every run of the pull request body on that head, same layout as `6f094aee/` below, plus
   `receipts/cli-terminal.txt`; `receipts/from-6f094aee/` holds the regeneration, motion and chat-turn records, which were made
